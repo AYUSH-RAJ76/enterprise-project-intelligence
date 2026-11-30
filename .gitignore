@@ -1,5 +1,6 @@
 # Local secrets and environment files
 .env
+.envrc
 .env.*
 !.env.example
 backend/.env
@@ -7,14 +8,22 @@ frontend/.env
 frontend/.env.*
 !frontend/.env.example
 
-# Python
+# Python environments, caches, and build output
 .venv/
+venv/
+env/
 __pycache__/
 *.py[cod]
 *.egg-info/
+build/
+dist/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
 
-# Node / frontend build output
+# Node / frontend
 frontend/node_modules/
 frontend/dist/
 
@@ -22,9 +31,11 @@ frontend/dist/
 *.db
 *.sqlite
 *.sqlite3
+*.log
 
 # Editors and OS files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+tempCodeRunnerFile.py
