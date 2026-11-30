@@ -1,0 +1,10 @@
+[
+  {"id":"github_latest_prs","query":"Show my latest GitHub pull requests.","intent":"github"},
+  {"id":"gmail_project","query":"Find emails related to Project X.","intent":"gmail"},
+  {"id":"slack_blockers","query":"What blockers were discussed in Slack?","intent":"slack"},
+  {"id":"multi_source","query":"Compare blockers in Slack with unresolved GitHub issues.","intent":"multi_source"},
+  {"id":"historical","query":"What changed since the previous project review?","intent":"complex_analytical"},
+  {"id":"conversational","query":"What is a project milestone?","intent":"conversational"},
+  {"id":"insufficient","query":"What is the current status of an unknown project?","intent":"conversational"}
+]
+
